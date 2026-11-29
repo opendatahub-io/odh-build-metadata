@@ -1,34 +1,23 @@
-build: '1'
+build: '2'
 qualityGate: ''
-status: unknown
-jenkinsUrl: /job/devops/job/promotion-gate-tests/1/
+status: passed
+jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/2/
 rhoaiVersion: 3.7.0-ea.1
 odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:e81f7d8478623dc1970728e09d02a45da075979eefe98ebc2d8a7ae7ae016fdd
 updateChannel: beta
-clusterName: pg-b1
-openshiftVersion: 4.22-latest
-podLogArchive: ods-install/rhods-logs-2026-11-29-1029.log.gz
-podLogArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/rhods-logs-2026-11-29-1029.log.gz
-bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/promotion-gate-bvt-1.tar.gz
-podLogArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/rhods-logs-2026-11-29-1029.log.gz
-bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/promotion-gate-bvt-1.tar.gz
-ocpConsoleUrl: https://console-openshift-console.apps.rosa.pg-b1.cuyp.s3.devshift.org
+clusterName: nmanos-stage
+openshiftVersion: 4.20-latest
+ocpConsoleUrl: https://console-openshift-console.apps.rosa.nmanos-stage.lxj4.s3.devshift.org
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/promotion-gate/rhoai-3.7-ea.1/rhoai-fbc-fragment-sha256-e81f7d8478623dc1970728e09d02a45da075979eefe98ebc2d8a7ae7ae016fdd/promotion-gate-test-summary.yaml
 operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:e81f7d8478623dc1970728e09d02a45da075979eefe98ebc2d8a7ae7ae016fdd
-orgPulseLinks:
-- label: Pod logs
-  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/rhods-logs-2026-11-29-1029.log.gz
-- label: BVT results
-  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/promotion-gate-bvt-1.tar.gz
-s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Fpromotion-gate-tests%2F1%2F
 cluster-health:
-  status: unknown
-  passed: 0
+  status: passed
+  passed: 1
   failed: 0
   skipped: 0
 operator-health:
-  status: unknown
-  passed: 0
+  status: passed
+  passed: 2
   failed: 0
   skipped: 0
 components:
@@ -134,7 +123,7 @@ components:
     failed: 0
     skipped: 0
   sparkoperator:
-    status: Ready
+    status: NotReady
     dscComponent: sparkoperator
     passed: 0
     failed: 0
@@ -146,7 +135,7 @@ components:
     failed: 0
     skipped: 0
   batchgateway:
-    status: Ready
+    status: NotReady
     dscComponent: aigateway.batchGateway
     passed: 0
     failed: 0
