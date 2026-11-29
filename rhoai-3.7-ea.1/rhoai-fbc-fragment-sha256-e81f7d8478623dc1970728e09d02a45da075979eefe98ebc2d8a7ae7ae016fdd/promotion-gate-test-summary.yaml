@@ -1,26 +1,28 @@
-build: '2'
-qualityGate: ''
+build: '1'
+qualityGate: smoke
 status: passed
-jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/2/
+jenkinsUrl: /job/devops/job/promotion-gate-tests/1/
 rhoaiVersion: 3.7.0-ea.1
 odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:e81f7d8478623dc1970728e09d02a45da075979eefe98ebc2d8a7ae7ae016fdd
 updateChannel: beta
-clusterName: nmanos-stage
+clusterName: pg-b1
 openshiftVersion: 4.20-latest
-podLogArchive: ods-install/rhods-logs-2026-11-29-1506.log.gz
-podLogArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/2/rhods-logs-2026-11-29-1506.log.gz
-bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/2/promotion-gate-bvt-2.tar.gz
-podLogArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/2/rhods-logs-2026-11-29-1506.log.gz
-bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/2/promotion-gate-bvt-2.tar.gz
-ocpConsoleUrl: https://console-openshift-console.apps.rosa.nmanos-stage.lxj4.s3.devshift.org
+podLogArchive: ods-install/rhods-logs-2026-11-29-1513.log.gz
+podLogArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/rhods-logs-2026-11-29-1513.log.gz
+bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/promotion-gate-bvt-1.tar.gz
+podLogArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/rhods-logs-2026-11-29-1513.log.gz
+bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/promotion-gate-bvt-1.tar.gz
+failureReason: 'Run Component Config Tests failed: Cannot invoke method endsWith()
+  on null object'
+ocpConsoleUrl: https://console-openshift-console.apps.rosa.pg-b1.cuyp.s3.devshift.org
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/promotion-gate/rhoai-3.7-ea.1/rhoai-fbc-fragment-sha256-e81f7d8478623dc1970728e09d02a45da075979eefe98ebc2d8a7ae7ae016fdd/promotion-gate-test-summary.yaml
 operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:e81f7d8478623dc1970728e09d02a45da075979eefe98ebc2d8a7ae7ae016fdd
 orgPulseLinks:
 - label: Pod logs
-  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/2/rhods-logs-2026-11-29-1506.log.gz
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/rhods-logs-2026-11-29-1513.log.gz
 - label: BVT results
-  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/2/promotion-gate-bvt-2.tar.gz
-s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Fdebug-promotion-gate-tests%2F2%2F
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/1/promotion-gate-bvt-1.tar.gz
+s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Fpromotion-gate-tests%2F1%2F
 cluster-health:
   status: passed
   passed: 1
@@ -28,7 +30,7 @@ cluster-health:
   skipped: 0
 operator-health:
   status: passed
-  passed: 2
+  passed: 4
   failed: 0
   skipped: 0
 components:
@@ -134,7 +136,7 @@ components:
     failed: 0
     skipped: 0
   sparkoperator:
-    status: NotReady
+    status: Ready
     dscComponent: sparkoperator
     passed: 0
     failed: 0
@@ -146,7 +148,7 @@ components:
     failed: 0
     skipped: 0
   batchgateway:
-    status: NotReady
+    status: Ready
     dscComponent: aigateway.batchGateway
     passed: 0
     failed: 0
