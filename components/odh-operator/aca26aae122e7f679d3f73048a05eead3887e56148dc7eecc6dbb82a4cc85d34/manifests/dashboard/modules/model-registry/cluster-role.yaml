@@ -1,0 +1,29 @@
+kind: ClusterRole
+apiVersion: rbac.authorization.k8s.io/v1
+metadata:
+  name: odh-dashboard-model-registry
+rules:
+  - apiGroups:
+      - config.openshift.io
+    resources:
+      - apiservers
+    resourceNames:
+      - cluster
+    verbs:
+      - get
+  - apiGroups:
+      - authorization.k8s.io
+    verbs:
+      - create
+    resources:
+      - subjectaccessreviews
+  # MCP catalog deploy readiness: read the gateways published by the MCP Lifecycle
+  # module operator. The CR is a cluster-scoped singleton named "default".
+  - apiGroups:
+      - components.platform.opendatahub.io
+    resources:
+      - mcplifecycleoperators
+    resourceNames:
+      - default
+    verbs:
+      - get

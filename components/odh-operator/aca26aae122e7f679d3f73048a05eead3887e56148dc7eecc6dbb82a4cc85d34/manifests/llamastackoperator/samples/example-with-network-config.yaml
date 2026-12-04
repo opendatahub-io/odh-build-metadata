@@ -1,0 +1,91 @@
+# OGX in Praxis-fronted (internal-only) mode. When Praxis mode is enabled, the operator restricts
+# ingress on port 8321 to the Praxis pods identified by spec.praxisMode.praxisSelector (defaulting
+# to pods labeled app.kubernetes.io/name: praxis-gateway in the praxis-standalone namespace) plus
+# the operator namespace. The network.policy.ingress rules below are ADDITIVE: they are appended
+# on top of that mandatory lock-down and cannot remove it.
+#
+# Omit spec.praxisMode for legacy mode. When spec.praxisMode is provided without enabled,
+# Kubernetes defaults spec.praxisMode.enabled to true; set it to false to force legacy mode.
+apiVersion: ogx.io/v1beta1
+kind: OGXServer
+metadata:
+  name: ogxserver-network-example
+spec:
+  distribution:
+    name: starter
+  praxisMode:
+    enabled: true
+    # praxisSelector identifies the Praxis instance that fronts this OGXServer. It is honored as the
+    # NetworkPolicy ingress peer. When omitted, the operator falls back to pods labeled
+    # app.kubernetes.io/name: praxis-gateway in the praxis-standalone namespace. Set it per-CR so
+    # different OGXServers can point at different Praxis instances independently.
+    praxisSelector:
+      namespace: praxis
+      podSelector:
+        matchLabels:
+          app: payload-processing
+  workload:
+    overrides:
+      env:
+        - name: OLLAMA_INFERENCE_MODEL
+          value: 'llama3.2:1b'
+        - name: OLLAMA_URL
+          value: 'http://ollama-server-service.ollama-dist.svc.cluster.local:11434'
+  network:
+    policy:
+      # These rules are added on top of the mandatory Praxis + operator ingress rules.
+      ingress:
+        - from:
+            - namespaceSelector:
+                matchLabels:
+                  kubernetes.io/metadata.name: nsA
+            - namespaceSelector:
+                matchExpressions:
+                  - key: team/authorized
+                    operator: Exists
+          ports:
+            - protocol: TCP
+              port: 8321
+---
+# NOTE: in Praxis mode (praxisMode.enabled: true) externalAccess.enabled is NOT honored — OGX is
+# internal-only. Setting it to true produces an admission warning and no external exposure
+# (Ingress) is created. In legacy mode (praxisMode.enabled: false) externalAccess.enabled is
+# honored and the operator creates an Ingress. This example documents the Praxis-mode behavior.
+apiVersion: ogx.io/v1beta1
+kind: OGXServer
+metadata:
+  name: ogxserver-external-access-ignored
+spec:
+  distribution:
+    name: starter
+  praxisMode:
+    enabled: true
+  workload:
+    overrides:
+      env:
+        - name: OLLAMA_INFERENCE_MODEL
+          value: 'llama3.2:1b'
+        - name: OLLAMA_URL
+          value: 'http://ollama-server-service.ollama-dist.svc.cluster.local:11434'
+  network:
+    externalAccess:
+      enabled: true # ignored: treated as false, no Ingress created
+---
+# Example with NetworkPolicy explicitly disabled (emergency escape hatch).
+apiVersion: ogx.io/v1beta1
+kind: OGXServer
+metadata:
+  name: ogxserver-no-networkpolicy
+spec:
+  distribution:
+    name: starter
+  workload:
+    overrides:
+      env:
+        - name: OLLAMA_INFERENCE_MODEL
+          value: 'llama3.2:1b'
+        - name: OLLAMA_URL
+          value: 'http://ollama-server-service.ollama-dist.svc.cluster.local:11434'
+  network:
+    policy:
+      enabled: false
