@@ -7,8 +7,14 @@ odsBuildUrl: latest
 updateChannel: fast
 clusterName: mock-gate-debug
 openshiftVersion: 4.20-latest
+bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/17/promotion-gate-bvt-17.tar.gz
+bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/17/promotion-gate-bvt-17.tar.gz
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/promotion-gate/rhoai-3.7-ea.1/latest/promotion-gate-test-summary.yaml
 operatorImage: latest
+orgPulseLinks:
+- label: BVT results
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/17/promotion-gate-bvt-17.tar.gz
+s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Fdebug-promotion-gate-tests%2F17%2F
 cluster-health:
   status: passed
   passed: 1
