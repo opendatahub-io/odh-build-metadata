@@ -1,7 +1,7 @@
-build: '19'
+build: '21'
 qualityGate: ''
 status: passed
-jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/19/
+jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/21/
 rhoaiVersion: 3.7-ea.1
 odsBuildUrl: latest
 updateChannel: fast
