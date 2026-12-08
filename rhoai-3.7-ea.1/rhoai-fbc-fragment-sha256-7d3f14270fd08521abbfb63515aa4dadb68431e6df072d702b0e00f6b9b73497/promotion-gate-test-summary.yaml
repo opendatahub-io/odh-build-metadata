@@ -1,74 +1,15 @@
-build: '38'
+build: '123'
 qualityGate: ''
 status: passed
-jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/38/
+jenkinsUrl: /job/devops/job/promotion-gate-tests/123/
 rhoaiVersion: 3.7.0-ea.1
 odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:7d3f14270fd08521abbfb63515aa4dadb68431e6df072d702b0e00f6b9b73497
 updateChannel: beta
-clusterName: mock-gate-debug
-openshiftVersion: 4.20-latest
+clusterName: pg-b123
+openshiftVersion: 4.21-latest
+ocpConsoleUrl: https://console-openshift-console.apps.rosa.pg-b123.habn.s3.devshift.org
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/promotion-gate/rhoai-3.7-ea.1/rhoai-fbc-fragment-sha256-7d3f14270fd08521abbfb63515aa4dadb68431e6df072d702b0e00f6b9b73497/promotion-gate-test-summary.yaml
 operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:7d3f14270fd08521abbfb63515aa4dadb68431e6df072d702b0e00f6b9b73497
-blockingComponentsMetaData:
-  operatorBundleImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:7d3f14270fd08521abbfb63515aa4dadb68431e6df072d702b0e00f6b9b73497
-  failedComponents:
-  - componentName: dashboard
-    Jira: ''
-    JiraUrl: ''
-  - componentName: aipipelines
-    Jira: ''
-    JiraUrl: ''
-  - componentName: ray
-    Jira: ''
-    JiraUrl: ''
-  - componentName: workbenches
-    Jira: ''
-    JiraUrl: ''
-  - componentName: kserve
-    Jira: ''
-    JiraUrl: ''
-  - componentName: ai-evaluations
-    Jira: ''
-    JiraUrl: ''
-  - componentName: ai-guardrails
-    Jira: ''
-    JiraUrl: ''
-  - componentName: ai-safety
-    Jira: ''
-    JiraUrl: ''
-  - componentName: ai-safety-orchestration
-    Jira: ''
-    JiraUrl: ''
-  - componentName: trainer
-    Jira: ''
-    JiraUrl: ''
-  - componentName: modelregistry
-    Jira: ''
-    JiraUrl: ''
-  - componentName: feastoperator
-    Jira: ''
-    JiraUrl: ''
-  - componentName: ogx
-    Jira: ''
-    JiraUrl: ''
-  - componentName: mlflowoperator
-    Jira: ''
-    JiraUrl: ''
-  - componentName: modelsasservice
-    Jira: ''
-    JiraUrl: ''
-  - componentName: sparkoperator
-    Jira: ''
-    JiraUrl: ''
-  - componentName: aigateway
-    Jira: ''
-    JiraUrl: ''
-  - componentName: batchgateway
-    Jira: ''
-    JiraUrl: ''
-  - componentName: mcplifecycleoperator
-    Jira: ''
-    JiraUrl: ''
 cluster-health:
   status: passed
   passed: 1
@@ -76,117 +17,138 @@ cluster-health:
   skipped: 0
 operator-health:
   status: passed
-  passed: 2
+  passed: 4
   failed: 0
   skipped: 0
 components:
   dashboard:
-    status: NotReady
+    status: Ready
+    dscComponent: dashboard.standard
     passed: 0
     failed: 0
     skipped: 0
   aipipelines:
-    status: NotReady
+    status: Ready
+    dscComponent: aipipelines
     passed: 0
     failed: 0
     skipped: 0
   ray:
-    status: NotReady
+    status: Ready
+    dscComponent: ray
     passed: 0
     failed: 0
     skipped: 0
   workbenches:
-    status: NotReady
+    status: Ready
+    dscComponent: workbenches
     passed: 0
     failed: 0
     skipped: 0
   kserve:
-    status: NotReady
+    status: Ready
+    dscComponent: kserve
     passed: 0
     failed: 0
     skipped: 0
   ai-evaluations:
-    status: NotReady
+    status: Ready
+    dscComponent: trustyai
     passed: 0
     failed: 0
     skipped: 0
   ai-guardrails:
-    status: NotReady
+    status: Ready
+    dscComponent: trustyai
     passed: 0
     failed: 0
     skipped: 0
   ai-safety:
-    status: NotReady
+    status: Ready
+    dscComponent: trustyai
     passed: 0
     failed: 0
     skipped: 0
   ai-safety-orchestration:
-    status: NotReady
+    status: Ready
+    dscComponent: trustyai
     passed: 0
     failed: 0
     skipped: 0
   trainingoperator:
     status: Unknown
+    dscComponent: trainer
     passed: 0
     failed: 0
     skipped: 0
   trainer:
-    status: NotReady
+    status: Ready
+    dscComponent: trainer
     passed: 0
     failed: 0
     skipped: 0
   modelregistry:
-    status: NotReady
+    status: Ready
+    dscComponent: aiHub
     passed: 0
     failed: 0
     skipped: 0
   feastoperator:
-    status: NotReady
+    status: Ready
+    dscComponent: data.featureStore
     passed: 0
     failed: 0
     skipped: 0
   llamastackoperator:
-    status: Unknown
+    status: NotInstalled
     passed: 0
     failed: 0
     skipped: 0
   ogx:
-    status: NotReady
+    status: Ready
+    dscComponent: ogx
     passed: 0
     failed: 0
     skipped: 0
   mlflowoperator:
-    status: NotReady
+    status: Ready
+    dscComponent: mlflowoperator
     passed: 0
     failed: 0
     skipped: 0
   modelsasservice:
-    status: NotReady
+    status: Ready
+    dscComponent: aigateway.modelsAsAService
     passed: 0
     failed: 0
     skipped: 0
   sparkoperator:
-    status: NotReady
+    status: Ready
+    dscComponent: sparkoperator
     passed: 0
     failed: 0
     skipped: 0
   aigateway:
-    status: NotReady
+    status: Ready
+    dscComponent: aigateway
     passed: 0
     failed: 0
     skipped: 0
   batchgateway:
-    status: NotReady
+    status: Ready
+    dscComponent: aigateway.batchGateway
     passed: 0
     failed: 0
     skipped: 0
   mcplifecycleoperator:
-    status: NotReady
+    status: Ready
+    dscComponent: mcplifecycleoperator
     passed: 0
     failed: 0
     skipped: 0
   dataregistry:
-    status: Unknown
+    status: Ready
+    dscComponent: data.dataRegistry
     passed: 0
     failed: 0
     skipped: 0
