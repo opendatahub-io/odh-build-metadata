@@ -1,7 +1,7 @@
-build: '33'
+build: '35'
 qualityGate: ''
 status: passed
-jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/33/
+jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/35/
 rhoaiVersion: 3.7-ea.1
 odsBuildUrl: latest
 updateChannel: fast
@@ -9,6 +9,63 @@ clusterName: mock-gate-debug
 openshiftVersion: 4.20-latest
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/promotion-gate/rhoai-3.7-ea.1/latest/promotion-gate-test-summary.yaml
 operatorImage: latest
+blockingComponentsMetaData:
+  operatorBundleImage: latest
+  failedComponents:
+  - componentName: dashboard
+    Jira: ''
+    JiraUrl: ''
+  - componentName: aipipelines
+    Jira: ''
+    JiraUrl: ''
+  - componentName: ray
+    Jira: ''
+    JiraUrl: ''
+  - componentName: workbenches
+    Jira: ''
+    JiraUrl: ''
+  - componentName: workbenchesv2
+    Jira: ''
+    JiraUrl: ''
+  - componentName: kserve
+    Jira: ''
+    JiraUrl: ''
+  - componentName: ai-evaluations
+    Jira: ''
+    JiraUrl: ''
+  - componentName: ai-guardrails
+    Jira: ''
+    JiraUrl: ''
+  - componentName: ai-safety
+    Jira: ''
+    JiraUrl: ''
+  - componentName: ai-safety-orchestration
+    Jira: ''
+    JiraUrl: ''
+  - componentName: trainer
+    Jira: ''
+    JiraUrl: ''
+  - componentName: modelregistry
+    Jira: ''
+    JiraUrl: ''
+  - componentName: feastoperator
+    Jira: ''
+    JiraUrl: ''
+  - componentName: ogx
+    Jira: ''
+    JiraUrl: ''
+  - componentName: mlflowoperator
+    Jira: ''
+    JiraUrl: ''
+  - componentName: modelsasservice
+    Jira: ''
+    JiraUrl: ''
+  - componentName: aigateway
+    Jira: ''
+    JiraUrl: ''
+  - componentName: mcplifecycleoperator
+    Jira: ''
+    JiraUrl: ''
 cluster-health:
   status: passed
   passed: 1
