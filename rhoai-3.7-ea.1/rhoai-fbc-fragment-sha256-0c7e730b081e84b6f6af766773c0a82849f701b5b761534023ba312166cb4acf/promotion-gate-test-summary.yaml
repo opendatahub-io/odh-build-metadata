@@ -1,7 +1,7 @@
-build: '50'
+build: '52'
 qualityGate: ''
 status: passed
-jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/50/
+jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/52/
 rhoaiVersion: 3.7.0-ea.1
 odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:0c7e730b081e84b6f6af766773c0a82849f701b5b761534023ba312166cb4acf
 updateChannel: beta
