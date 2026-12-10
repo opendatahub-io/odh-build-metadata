@@ -1,14 +1,13 @@
-build: '45'
+build: '50'
 qualityGate: ''
 status: passed
-jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/45/
+jenkinsUrl: /job/devops/job/debug-promotion-gate-tests/50/
 rhoaiVersion: 3.7.0-ea.1
 odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:0c7e730b081e84b6f6af766773c0a82849f701b5b761534023ba312166cb4acf
 updateChannel: beta
+leaderPr: https://github.com/red-hat-data-services/gated-artifacts-promoter/pull/194
 clusterName: mock-gate-debug
 openshiftVersion: 4.20-latest
-bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/45/promotion-gate-bvt-45.tar.gz
-bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/45/promotion-gate-bvt-45.tar.gz
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/promotion-gate/rhoai-3.7-ea.1/rhoai-fbc-fragment-sha256-0c7e730b081e84b6f6af766773c0a82849f701b5b761534023ba312166cb4acf/promotion-gate-test-summary.yaml
 operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:0c7e730b081e84b6f6af766773c0a82849f701b5b761534023ba312166cb4acf
 blockingComponentsMetaData:
@@ -71,10 +70,6 @@ blockingComponentsMetaData:
   - componentName: mcplifecycleoperator
     Jira: ''
     JiraUrl: ''
-orgPulseLinks:
-- label: BVT results
-  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/debug-promotion-gate-tests/45/promotion-gate-bvt-45.tar.gz
-s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Fdebug-promotion-gate-tests%2F45%2F
 cluster-health:
   status: passed
   passed: 1
