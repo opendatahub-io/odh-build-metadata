@@ -1,28 +1,28 @@
-build: '141'
+build: '142'
 qualityGate: ''
 status: failed
-jenkinsUrl: /job/devops/job/promotion-gate-tests/141/
+jenkinsUrl: /job/devops/job/promotion-gate-tests/142/
 rhoaiVersion: 3.7.0-ea.1
 odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:ade3d5344a2d8c37e45bdb8e942322eb2b6d8c23acbc2b4a1d9aff44a294c258
 updateChannel: beta
-clusterName: pg-b141
+clusterName: pg-b142
 openshiftVersion: 4.20-latest
-podLogArchive: ods-install/rhods-logs-2026-12-11-1633.log.gz
-podLogArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/rhods-logs-2026-12-11-1633.log.gz
-bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/promotion-gate-bvt-141.tar.gz
-podLogArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/rhods-logs-2026-12-11-1633.log.gz
-bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/promotion-gate-bvt-141.tar.gz
+podLogArchive: ods-install/rhods-logs-2026-12-11-1939.log.gz
+podLogArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/142/rhods-logs-2026-12-11-1939.log.gz
+bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/142/promotion-gate-bvt-142.tar.gz
+podLogArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/142/rhods-logs-2026-12-11-1939.log.gz
+bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/142/promotion-gate-bvt-142.tar.gz
 failureReason: 'Deploy RHOAI operator failed: Can Install RHODS Operator: Pod defined
   by selector "app.kubernetes.io/name=dc-controller" in "redhat-ods-applications"
   namespace is not ready.'
 jiraIssues:
 - key: RHAI-151518
   url: https://redhat.atlassian.net/browse/RHAI-151518
-  action: created
+  action: reused
 - key: RHAI-151519
   url: https://redhat.atlassian.net/browse/RHAI-151519
-  action: created
-ocpConsoleUrl: https://console-openshift-console.apps.rosa.pg-b141.aby1.s3.devshift.org
+  action: reused
+ocpConsoleUrl: https://console-openshift-console.apps.rosa.pg-b142.t9tl.s3.devshift.org
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/promotion-gate/rhoai-3.7-ea.1/rhoai-fbc-fragment-sha256-ade3d5344a2d8c37e45bdb8e942322eb2b6d8c23acbc2b4a1d9aff44a294c258/promotion-gate-test-summary.yaml
 operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:ade3d5344a2d8c37e45bdb8e942322eb2b6d8c23acbc2b4a1d9aff44a294c258
 blockingComponentsMetaData:
@@ -42,10 +42,10 @@ blockingComponentsMetaData:
     JiraUrl: https://redhat.atlassian.net/browse/RHAI-151519
 orgPulseLinks:
 - label: Pod logs
-  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/rhods-logs-2026-12-11-1633.log.gz
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/142/rhods-logs-2026-12-11-1939.log.gz
 - label: BVT results
-  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/promotion-gate-bvt-141.tar.gz
-s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Fpromotion-gate-tests%2F141%2F
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/142/promotion-gate-bvt-142.tar.gz
+s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Fpromotion-gate-tests%2F142%2F
 cluster-health:
   status: passed
   passed: 1
