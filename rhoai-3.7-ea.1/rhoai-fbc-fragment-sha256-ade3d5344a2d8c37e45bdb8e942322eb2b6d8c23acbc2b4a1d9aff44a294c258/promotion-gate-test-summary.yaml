@@ -1,0 +1,196 @@
+build: '141'
+qualityGate: ''
+status: failed
+jenkinsUrl: /job/devops/job/promotion-gate-tests/141/
+rhoaiVersion: 3.7.0-ea.1
+odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:ade3d5344a2d8c37e45bdb8e942322eb2b6d8c23acbc2b4a1d9aff44a294c258
+updateChannel: beta
+clusterName: pg-b141
+openshiftVersion: 4.20-latest
+podLogArchive: ods-install/rhods-logs-2026-12-11-1633.log.gz
+podLogArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/rhods-logs-2026-12-11-1633.log.gz
+bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/promotion-gate-bvt-141.tar.gz
+podLogArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/rhods-logs-2026-12-11-1633.log.gz
+bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/promotion-gate-bvt-141.tar.gz
+failureReason: 'Deploy RHOAI operator failed: Can Install RHODS Operator: Pod defined
+  by selector "app.kubernetes.io/name=dc-controller" in "redhat-ods-applications"
+  namespace is not ready.'
+jiraIssues:
+- key: RHAI-151518
+  url: https://redhat.atlassian.net/browse/RHAI-151518
+  action: created
+- key: RHAI-151519
+  url: https://redhat.atlassian.net/browse/RHAI-151519
+  action: created
+ocpConsoleUrl: https://console-openshift-console.apps.rosa.pg-b141.aby1.s3.devshift.org
+githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/promotion-gate/rhoai-3.7-ea.1/rhoai-fbc-fragment-sha256-ade3d5344a2d8c37e45bdb8e942322eb2b6d8c23acbc2b4a1d9aff44a294c258/promotion-gate-test-summary.yaml
+operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:ade3d5344a2d8c37e45bdb8e942322eb2b6d8c23acbc2b4a1d9aff44a294c258
+blockingComponentsMetaData:
+  operatorBundleImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:ade3d5344a2d8c37e45bdb8e942322eb2b6d8c23acbc2b4a1d9aff44a294c258
+  failedComponents:
+  - componentName: KubeRay
+    Jira: ''
+    JiraUrl: ''
+  - componentName: Feature Store
+    Jira: ''
+    JiraUrl: ''
+  - componentName: TestOps
+    Jira: RHAI-151518
+    JiraUrl: https://redhat.atlassian.net/browse/RHAI-151518
+  - componentName: TestOps
+    Jira: RHAI-151519
+    JiraUrl: https://redhat.atlassian.net/browse/RHAI-151519
+orgPulseLinks:
+- label: Pod logs
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/rhods-logs-2026-12-11-1633.log.gz
+- label: BVT results
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/141/promotion-gate-bvt-141.tar.gz
+s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Fpromotion-gate-tests%2F141%2F
+cluster-health:
+  status: passed
+  passed: 1
+  failed: 0
+  skipped: 0
+operator-health:
+  status: failed
+  passed: 2
+  failed: 2
+  skipped: 0
+components:
+  dashboard:
+    status: Ready
+    dscComponent: dashboard.standard
+    passed: 0
+    failed: 0
+    skipped: 0
+  aipipelines:
+    status: Ready
+    dscComponent: aipipelines
+    passed: 0
+    failed: 0
+    skipped: 0
+  ray:
+    status: NotReady
+    dscComponent: ray
+    passed: 0
+    failed: 0
+    skipped: 0
+  workbenches:
+    status: Ready
+    dscComponent: workbenches
+    passed: 0
+    failed: 0
+    skipped: 0
+  kserve:
+    status: Ready
+    dscComponent: kserve
+    passed: 0
+    failed: 0
+    skipped: 0
+  ai-evaluations:
+    status: Ready
+    dscComponent: trustyai
+    passed: 0
+    failed: 0
+    skipped: 0
+  ai-guardrails:
+    status: Ready
+    dscComponent: trustyai
+    passed: 0
+    failed: 0
+    skipped: 0
+  ai-safety:
+    status: Ready
+    dscComponent: trustyai
+    passed: 0
+    failed: 0
+    skipped: 0
+  ai-safety-orchestration:
+    status: Ready
+    dscComponent: trustyai
+    passed: 0
+    failed: 0
+    skipped: 0
+  trainingoperator:
+    status: Unknown
+    dscComponent: trainer
+    passed: 0
+    failed: 0
+    skipped: 0
+  trainer:
+    status: Ready
+    dscComponent: trainer
+    passed: 0
+    failed: 0
+    skipped: 0
+  modelregistry:
+    status: Ready
+    dscComponent: aiHub
+    passed: 0
+    failed: 0
+    skipped: 0
+  feastoperator:
+    status: NotReady
+    dscComponent: data.featureStore
+    passed: 0
+    failed: 0
+    skipped: 0
+  llamastackoperator:
+    status: NotInstalled
+    passed: 0
+    failed: 0
+    skipped: 0
+  ogx:
+    status: Ready
+    dscComponent: ogx
+    passed: 0
+    failed: 0
+    skipped: 0
+  mlflowoperator:
+    status: Ready
+    dscComponent: mlflowoperator
+    passed: 0
+    failed: 0
+    skipped: 0
+  modelsasservice:
+    status: Ready
+    dscComponent: aigateway.modelsAsAService
+    passed: 0
+    failed: 0
+    skipped: 0
+  sparkoperator:
+    status: Ready
+    dscComponent: sparkoperator
+    passed: 0
+    failed: 0
+    skipped: 0
+  aigateway:
+    status: Ready
+    dscComponent: aigateway
+    passed: 0
+    failed: 0
+    skipped: 0
+  batchgateway:
+    status: Ready
+    dscComponent: aigateway.batchGateway
+    passed: 0
+    failed: 0
+    skipped: 0
+  mcplifecycleoperator:
+    status: Ready
+    dscComponent: mcplifecycleoperator
+    passed: 0
+    failed: 0
+    skipped: 0
+  dataregistry:
+    status: NotReady
+    dscComponent: data.dataRegistry
+    passed: 0
+    failed: 0
+    skipped: 0
+  dataconnecthub:
+    status: NotReady
+    dscComponent: data.dataConnectHub
+    passed: 0
+    failed: 0
+    skipped: 0
