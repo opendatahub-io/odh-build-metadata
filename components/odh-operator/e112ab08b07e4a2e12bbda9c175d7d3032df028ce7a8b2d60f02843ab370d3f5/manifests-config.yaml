@@ -1,0 +1,528 @@
+map:
+  odh-workbenches-operator:
+    src: charts/operator
+    dest: workbenches
+    type: chart
+    git.url: https://github.com/opendatahub-io/workbenches-operator
+    git.commit: 98c63ccfafdade80c4195bb3d352d8a3b2a36b40
+  odh-kserve-module-operator:
+    src: kserve-module/config
+    dest: kserve-module-operator
+    git.url: https://github.com/opendatahub-io/kserve
+    git.commit: 8d4f7da1ca019b114a33130ddbfa4b0136e10ff8
+  odh-data-science-pipelines-operator-controller:
+    src: config
+    dest: datasciencepipelines
+    git.url: https://github.com/opendatahub-io/data-science-pipelines-operator
+    git.commit: 3e9d7f61f5437ccb481f2e03875ed553f462fc74
+  odh-ray-module-operator:
+    src: config
+    dest: ray
+    git.url: https://github.com/opendatahub-io/ray-module-operator
+    git.commit: c08c153f6498f94aa27cf32f40eac60fbf0310e2
+  odh-trustyai-module-operator:
+    src: trustyai-operator-module/config
+    dest: trustyai
+    git.url: https://github.com/opendatahub-io/trustyai-service-operator
+    git.commit: c7599e1ca7421bf889e37a8c6073ab6405995291
+  odh-model-registry-operator:
+    src: config
+    dest: aihub
+    git.url: https://github.com/opendatahub-io/model-registry-operator
+    git.commit: 3008478cc2dc4ac0558f19c4b19083c74feb8f65
+  odh-dashboard-operator:
+    src: dashboard-operator/charts/dashboard
+    dest: dashboard-operator
+    type: chart
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 2e1b8fdd3f081d3b61dac2859c736a5a46a4e2a9
+  odh-mlflow-operator:
+    src: config
+    dest: mlflowoperator
+    git.url: https://github.com/opendatahub-io/mlflow-operator
+    git.commit: 277fee96f84fe0c9207560a9a2dfcc6698970159
+  odh-spark-operator-module:
+    src: spark-operator-module/config
+    dest: sparkoperator
+    git.url: https://github.com/opendatahub-io/spark-operator
+    git.commit: 0118c980f84fd701c90085ad909f3941aa61bcb2
+  odh-ai-gateway-operator:
+    src: config
+    dest: aigateway
+    git.url: https://github.com/opendatahub-io/ai-gateway-operator
+    git.commit: 89846486ae8af13e36e0c4753ff1a9748236df5d
+  odh-mcp-lifecycle-module-operator:
+    src: config
+    dest: mcplifecycleoperator
+    git.url: https://github.com/opendatahub-io/mcp-lifecycle-module-operator
+    git.commit: aed87155a74b4dcd429e0d8276ec84ca963a3327
+  odh-feast-module-operator:
+    src: config/chart
+    dest: data
+    type: chart
+    git.url: https://github.com/opendatahub-io/feast-module-operator
+    git.commit: 6687a048bdb9e050b41f3a2c712bbbb5fd167a2d
+  odh-ogx-module-operator:
+    src: ogx-module/config
+    dest: ogx
+    git.url: https://github.com/opendatahub-io/ogx-k8s-operator
+    git.commit: 8c4ee3beff268461128f4eaf14ad0aee57f99671
+  odh-observability:
+    src: charts/odh-observability
+    dest: odh-observability
+    type: chart
+    git.url: https://github.com/opendatahub-io/odh-observability
+    git.commit: db861fc8b96a023ff8d41256b12dc6e19f94c2fd
+  odh-db-operator:
+    src: config/chart
+    dest: databaseservice
+    type: chart
+    git.url: https://github.com/opendatahub-io/opendatahub-db-operator
+    git.commit: 1ea7e1ea619f15aa7f3f449d15659493034727d2
+  odh-trainer-operator:
+    src: rhoai/operator/config
+    dest: trainer
+    git.url: https://github.com/opendatahub-io/trainer
+    git.commit: dd3980ebb669c3ebacbb30d4cb53c629f313d676
+additional_meta:
+  odh-kf-notebook-controller:
+    git.url: https://github.com/opendatahub-io/kubeflow
+    git.commit: daed22b41d118fd6a98dc264097448d58290a59c
+  odh-dashboard:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 3b09dd6226f2686cc3a69277cc5f2664dd78eb64
+  odh-notebook-controller:
+    git.url: https://github.com/opendatahub-io/kubeflow
+    git.commit: daed22b41d118fd6a98dc264097448d58290a59c
+  odh-model-controller:
+    git.url: https://github.com/opendatahub-io/odh-model-controller
+    git.commit: b2801b8e25cc49f2d6358d42e3e0ef14d8183003
+  odh-trustyai-service:
+    git.url: https://github.com/opendatahub-io/trustyai-explainability
+    git.commit: 63e40c46ad36c80673e3ef5365a822785d9f2511
+  odh-trustyai-service-operator:
+    git.url: https://github.com/opendatahub-io/trustyai-service-operator
+    git.commit: c7599e1ca7421bf889e37a8c6073ab6405995291
+  odh-kuberay-operator-controller:
+    git.url: https://github.com/opendatahub-io/kuberay
+    git.commit: bd6361a84de453a5347f6fc88c0e85a9333da764
+  odh-mlmd-grpc-server:
+    git.url: https://github.com/opendatahub-io/ml-metadata
+    git.commit: eb040755426afeb3d3a3f4cc427fd059d79631aa
+  odh-ml-pipelines-api-server-v2:
+    git.url: https://github.com/opendatahub-io/data-science-pipelines
+    git.commit: 4df0526318dae0ff232bed0a61ffd4445cc815a2
+  odh-ml-pipelines-persistenceagent-v2:
+    git.url: https://github.com/opendatahub-io/data-science-pipelines
+    git.commit: 954b6f94f4e67eeb5be00219404089e50fdb72b2
+  odh-ml-pipelines-scheduledworkflow-v2:
+    git.url: https://github.com/opendatahub-io/data-science-pipelines
+    git.commit: 954b6f94f4e67eeb5be00219404089e50fdb72b2
+  odh-ml-pipelines-driver:
+    git.url: https://github.com/opendatahub-io/data-science-pipelines
+    git.commit: 954b6f94f4e67eeb5be00219404089e50fdb72b2
+  odh-ml-pipelines-launcher:
+    git.url: https://github.com/opendatahub-io/data-science-pipelines
+    git.commit: 4df0526318dae0ff232bed0a61ffd4445cc815a2
+  odh-data-science-pipelines-argo-argoexec:
+    git.url: https://github.com/opendatahub-io/argo-workflows
+    git.commit: 985dffadfca7f972966e9f2acdf93348afe8e8e8
+  odh-data-science-pipelines-argo-workflowcontroller:
+    git.url: https://github.com/opendatahub-io/argo-workflows
+    git.commit: 985dffadfca7f972966e9f2acdf93348afe8e8e8
+  odh-model-registry:
+    git.url: https://github.com/opendatahub-io/model-registry
+    git.commit: 86acea24068abd28ff3a5702e1f89f8e1ba6cecb
+  odh-training-operator:
+    git.url: https://github.com/opendatahub-io/training-operator
+    git.commit: f6c57e481ca17a27bca4d4324240fcd245770287
+  odh-feast-operator:
+    git.url: https://github.com/opendatahub-io/feast
+    git.commit: b4fe31109bc1bfab9152f8a8adafb73a7e39fdc8
+  odh-feature-server:
+    git.url: https://github.com/opendatahub-io/feast
+    git.commit: b4fe31109bc1bfab9152f8a8adafb73a7e39fdc8
+  odh-kserve-agent:
+    git.url: https://github.com/opendatahub-io/kserve
+    git.commit: 8d4f7da1ca019b114a33130ddbfa4b0136e10ff8
+  odh-kserve-controller:
+    git.url: https://github.com/opendatahub-io/kserve
+    git.commit: 8d4f7da1ca019b114a33130ddbfa4b0136e10ff8
+  odh-kserve-router:
+    git.url: https://github.com/opendatahub-io/kserve
+    git.commit: 8d4f7da1ca019b114a33130ddbfa4b0136e10ff8
+  odh-kserve-storage-initializer:
+    git.url: https://github.com/opendatahub-io/kserve
+    git.commit: 8d4f7da1ca019b114a33130ddbfa4b0136e10ff8
+  odh-ta-lmes-driver:
+    git.url: https://github.com/opendatahub-io/trustyai-service-operator
+    git.commit: c7599e1ca7421bf889e37a8c6073ab6405995291
+  odh-ta-lmes-job:
+    git.url: https://github.com/opendatahub-io/lm-evaluation-harness
+    git.commit: 38928bf9a64b44c4b327e6e25b47bd2eebcaebab
+  odh-trustyai-vllm-orchestrator-gateway:
+    git.url: https://github.com/opendatahub-io/vllm-orchestrator-gateway
+    git.commit: 1cb2d2ca4430f804fc5e4cc4f497913ebdf9af90
+  odh-pipeline-runtime-datascience-cpu-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 6317d9d102c50661907a1d8dfb50e6ddd6fa0ba5
+  odh-pipeline-runtime-minimal-cpu-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 6317d9d102c50661907a1d8dfb50e6ddd6fa0ba5
+  odh-pipeline-runtime-pytorch-cuda-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: bdf4764c0974e23da32299f8faf81124c8c55571
+  odh-pipeline-runtime-tensorflow-cuda-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: bdf4764c0974e23da32299f8faf81124c8c55571
+  odh-workbench-codeserver-datascience-cpu-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 6317d9d102c50661907a1d8dfb50e6ddd6fa0ba5
+  odh-workbench-jupyter-datascience-cpu-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 6317d9d102c50661907a1d8dfb50e6ddd6fa0ba5
+  odh-workbench-jupyter-minimal-cpu-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 6317d9d102c50661907a1d8dfb50e6ddd6fa0ba5
+  odh-workbench-jupyter-minimal-cuda-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 6317d9d102c50661907a1d8dfb50e6ddd6fa0ba5
+  odh-workbench-jupyter-minimal-rocm-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 6317d9d102c50661907a1d8dfb50e6ddd6fa0ba5
+  odh-workbench-jupyter-pytorch-cuda-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: bdf4764c0974e23da32299f8faf81124c8c55571
+  odh-workbench-jupyter-tensorflow-cuda-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: bdf4764c0974e23da32299f8faf81124c8c55571
+  odh-guardrails-detector-huggingface-runtime:
+    git.url: https://github.com/opendatahub-io/guardrails-detectors
+    git.commit: bead2b80da25364f7396920eca881c1e8941be93
+  odh-openvino-model-server:
+    git.url: https://github.com/opendatahub-io/openvino_model_server
+    git.commit: 212007dfcf32b713fd9380373ea40afe969f7d42
+  odh-model-registry-job-async-upload:
+    git.url: https://github.com/opendatahub-io/model-registry
+    git.commit: 86acea24068abd28ff3a5702e1f89f8e1ba6cecb
+  odh-workbench-jupyter-pytorch-llmcompressor-cuda-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: ac78e59d440cf302b5ab7ce2dc10191755dd1a72
+  odh-pipeline-runtime-pytorch-llmcompressor-cuda-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: bdf4764c0974e23da32299f8faf81124c8c55571
+  odh-model-metadata-collection:
+    git.url: https://github.com/opendatahub-io/model-metadata-collection
+    git.commit: f060f074811d3ba66fa2c3e29cd2ef43fad25669
+  odh-mod-arch-gen-ai:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 38318bd0ad11b87edca621a1fc4b5f64da5d8e3a
+  odh-kube-auth-proxy:
+    git.url: https://github.com/opendatahub-io/kube-auth-proxy
+    git.commit: 1bc4084ca280520d98e78ee1d3f3b6cedff99de9
+  odh-maas-api:
+    git.url: https://github.com/opendatahub-io/models-as-a-service
+    git.commit: 20bfa85b99799bb7be65c20a62109d0dbfee0eb2
+  odh-trustyai-ragas-lls-provider-dsp:
+    git.url: https://github.com/opendatahub-io/llama-stack-provider-ragas
+    git.commit: c965f047397ced2ea698f4680b1a79d1b476911c
+  odh-training-cuda121-torch24-py311:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: a8c4b13aaa2189b0cbfcc3fb990459b3ccb7329f
+  odh-training-cuda124-torch25-py311:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: a8c4b13aaa2189b0cbfcc3fb990459b3ccb7329f
+  odh-training-cuda128-torch28-py312:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: b9fa0ea5e4397eb77cc92b2c92c34aea4165ff7d
+  odh-training-rocm62-torch24-py311:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: 3c830ef676a67d907251eb7b240c6e73d5b8dc2d
+  odh-training-rocm62-torch25-py311:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: a6566cd84c46a6a1904db901cbe32b70a72e8cd2
+  odh-training-rocm64-torch28-py312:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: 2626e9b1807841740176d2a24100f4587f57913f
+  odh-mod-arch-model-registry:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 95fedd6b865c2401458ec9f3524214b473a05f6c
+  odh-trainer:
+    git.url: https://github.com/opendatahub-io/trainer
+    git.commit: dd3980ebb669c3ebacbb30d4cb53c629f313d676
+  odh-mlserver:
+    git.url: https://github.com/opendatahub-io/MLServer
+    git.commit: dadf9915c174d60ef2343f2f9da9606e27f7ab46
+  odh-mlflow:
+    git.url: https://github.com/opendatahub-io/mlflow
+    git.commit: e8c5c2eab3ae5de2bcc02f7c6291eca7c1220f42
+  odh-training-rocm64-torch29-py312:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: 57f954a78602b59b8b81dd85537df2c1d484c05d
+  odh-training-cuda128-torch29-py312:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: 10d40f1221befa4b6f6fb51e6ecad8dbd128f70a
+  odh-mod-arch-maas:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 3b09dd6226f2686cc3a69277cc5f2664dd78eb64
+  odh-spark-operator:
+    git.url: https://github.com/opendatahub-io/spark-operator
+    git.commit: 0118c980f84fd701c90085ad909f3941aa61bcb2
+  odh-mod-arch-mlflow:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: b304ea5060a3ccfef0b7c456fbe5e954a652a571
+  odh-mod-arch-eval-hub:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 0040e6376f0e4daf59ae17bc899c06aa34de5557
+  odh-mod-arch-autorag:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: d101468f9da7807f904c4ee1b96b165fba7bf168
+  odh-mod-arch-automl:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 564703c5ff42943329676fc73de2545553191359
+  odh-maas-controller:
+    git.url: https://github.com/opendatahub-io/models-as-a-service
+    git.commit: 20bfa85b99799bb7be65c20a62109d0dbfee0eb2
+  odh-autorag:
+    git.url: https://github.com/opendatahub-io/pipelines-components
+    git.commit: f83797f41abe3f579eb0d86c4e788262ff9883e6
+  odh-automl:
+    git.url: https://github.com/opendatahub-io/pipelines-components
+    git.commit: cbaa90f20c805580279d5834e152900e8f401d31
+  odh-ai-gateway-payload-processing:
+    git.url: https://github.com/opendatahub-io/ai-gateway-payload-processing
+    git.commit: 4d7fcc0894334a03c33be4a5f72337827d36783b
+  odh-pipelines-components:
+    git.url: https://github.com/opendatahub-io/pipelines-components
+    git.commit: 13b0f9626c242ea88eda49e3f1bcc2cb112abacd
+  odh-model-serving-api:
+    git.url: https://github.com/opendatahub-io/odh-model-controller
+    git.commit: b2801b8e25cc49f2d6358d42e3e0ef14d8183003
+  odh-kserve-autogluon-server:
+    git.url: https://github.com/opendatahub-io/kserve
+    git.commit: 756aaf9a141ec5f384b4198fc43a69a80d7fff4b
+  odh-kserve-llmisvc-controller:
+    git.url: https://github.com/opendatahub-io/kserve
+    git.commit: 8d4f7da1ca019b114a33130ddbfa4b0136e10ff8
+  odh-rhaii-cluster-validator:
+    git.url: https://github.com/opendatahub-io/rhaii-cluster-validation
+    git.commit: fe38c38d8e34ba31b88c7899104c3a5c80362619
+  odh-rhaii-validator-tools:
+    git.url: https://github.com/opendatahub-io/rhaii-cluster-validation
+    git.commit: 387f2890cfa7109fcd1a07cf8c40ddf3935ed8be
+  odh-llm-d-batch-gateway-apiserver:
+    git.url: https://github.com/opendatahub-io/batch-gateway
+    git.commit: 77271df4acbabdcfd430c69a63879c736315e8b9
+  odh-llm-d-batch-gateway-processor:
+    git.url: https://github.com/opendatahub-io/batch-gateway
+    git.commit: 77271df4acbabdcfd430c69a63879c736315e8b9
+  odh-llm-d-batch-gateway-gc:
+    git.url: https://github.com/opendatahub-io/batch-gateway
+    git.commit: 77271df4acbabdcfd430c69a63879c736315e8b9
+  odh-kserve-localmodelnode-agent:
+    git.url: https://github.com/opendatahub-io/kserve
+    git.commit: 8d4f7da1ca019b114a33130ddbfa4b0136e10ff8
+  odh-kserve-localmodel-controller:
+    git.url: https://github.com/opendatahub-io/kserve
+    git.commit: 8d4f7da1ca019b114a33130ddbfa4b0136e10ff8
+  odh-kube-rbac-proxy:
+    git.url: https://github.com/opendatahub-io/kube-rbac-proxy
+    git.commit: a615fbaf06eecaa3ffcd2b9de8937f33ed8bb516
+  odh-ai-gateway-payload-processing-e2e:
+    git.url: https://github.com/opendatahub-io/ai-gateway-payload-processing
+    git.commit: 4d7fcc0894334a03c33be4a5f72337827d36783b
+  odh-eval-hub:
+    git.url: https://github.com/opendatahub-io/eval-hub
+    git.commit: 013872067b2fdb1eca0dda850e34ba5776ccdd78
+  odh-trustyai-nemo-guardrails-serve:
+    git.url: https://github.com/opendatahub-io/NeMo-Guardrails
+    git.commit: 5b40ea844b6269fa3a889921cefe75860a108a81
+  odh-trustyai-garak-lls-provider-dsp:
+    git.url: https://github.com/opendatahub-io/llama-stack-provider-trustyai-garak
+    git.commit: 552d56959256b0a2d947b4200374974aca1c65b2
+  odh-ogx-k8s-operator:
+    git.url: https://github.com/opendatahub-io/ogx-k8s-operator
+    git.commit: 8c4ee3beff268461128f4eaf14ad0aee57f99671
+  odh-ogx-core:
+    git.url: https://github.com/opendatahub-io/ogx-distribution
+    git.commit: 90bceb0e365e956ec4dbf2e5eb6b2f8693aa2dd6
+  odh-agents-operator:
+    git.url: https://github.com/opendatahub-io/agents-operator
+    git.commit: f3227ee249b7edb9cd6988b4514e0b265e7174b0
+  odh-mod-arch-agent-ops:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: aead56c790fa2458f0f57b9c2263a8750b352c7f
+  odh-batch-gateway-operator:
+    git.url: https://github.com/opendatahub-io/llm-d-batch-gateway-operator
+    git.commit: 068034df4afe11aac393d46fc7ffc48929bac190
+  odh-llm-d-async:
+    git.url: https://github.com/opendatahub-io/llm-d-async
+    git.commit: 6bd259964ecf467b1f887be825c31daa8f59fbc4
+  odh-llm-d-router-disagg-sidecar:
+    git.url: https://github.com/opendatahub-io/llm-d-router
+    git.commit: 449701231d9676fc5355c5638cd544b9cd3e33cd
+  odh-authbridge-proxy:
+    git.url: https://github.com/opendatahub-io/agents-operator
+    git.commit: f3227ee249b7edb9cd6988b4514e0b265e7174b0
+  odh-workbenches-controller:
+    git.url: https://github.com/opendatahub-io/workbenches
+    git.commit: c4694a04edd8dc0dd6a23c3b9d7a38d494a7feaa
+  odh-llm-d-router-endpoint-picker:
+    git.url: https://github.com/opendatahub-io/llm-d-router
+    git.commit: 449701231d9676fc5355c5638cd544b9cd3e33cd
+  odh-mcp-lifecycle-operator:
+    git.url: https://github.com/opendatahub-io/mcp-lifecycle-operator
+    git.commit: 9abcf5ed831cf53a702465f3368efad36c4f3f32
+  odh-rhoai-mcp:
+    git.url: https://github.com/opendatahub-io/rhoai-mcp
+    git.commit: cb477147dbd2c36deade514bc647d7e6f9a3089c
+  odh-core-bff:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 3b09dd6226f2686cc3a69277cc5f2664dd78eb64
+  odh-mlserver-cuda:
+    git.url: https://github.com/opendatahub-io/MLServer
+    git.commit: a2dfff4042a69bc9aa1e0ae344c5b70d926a61fc
+  odh-mcp-lifecycle-operator-e2e:
+    git.url: https://github.com/opendatahub-io/mcp-lifecycle-operator
+    git.commit: 9abcf5ed831cf53a702465f3368efad36c4f3f32
+  odh-th-torch-cpu-py312:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: aea0fa907442298ad9b14d91843d66346add1ff1
+  odh-th-torch-cuda-py312:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: aea0fa907442298ad9b14d91843d66346add1ff1
+  odh-th-torch-rocm-py312:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: aea0fa907442298ad9b14d91843d66346add1ff1
+  odh-trustyai-service-py:
+    git.url: https://github.com/opendatahub-io/trustyai-service
+    git.commit: b10148dfe504341cb9ab3ea75836f2fe02dba1ce
+  odh-data-connect-hub-flight:
+    git.url: https://github.com/opendatahub-io/data-connect-hub
+    git.commit: 6d098a9c299aeb8e63a0b690bb97e3cd8ac25fc9
+  odh-data-connect-hub-rest:
+    git.url: https://github.com/opendatahub-io/data-connect-hub
+    git.commit: 6d098a9c299aeb8e63a0b690bb97e3cd8ac25fc9
+  odh-openshell-cli:
+    git.url: https://github.com/opendatahub-io/openshell
+    git.commit: f4fc41facd47f7f4746a05c4f2809abfd279cad6
+  odh-data-connect-hub-controller:
+    git.url: https://github.com/opendatahub-io/data-connect-hub
+    git.commit: 6d098a9c299aeb8e63a0b690bb97e3cd8ac25fc9
+  odh-praxis-extproc:
+    git.url: https://github.com/opendatahub-io/praxis-extproc
+    git.commit: fbaa3fb37ec07d8715a5c7999f8433c7a286e994
+  odh-mod-arch-notebooks:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 51b45f5b8343fab84fec11bbff07ddfcf5bf5c53
+  odh-pipeline-runtime-baseline-cpu-py312-c9s:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 6842651a264b6ecfba98e3b20313ec3c66a13baf
+  odh-modelexpress-operator:
+    git.url: https://github.com/opendatahub-io/modelexpress
+    git.commit: abf97f7dd720589f4c467a3ecdec61d5d1b08d51
+  odh-modelexpress:
+    git.url: https://github.com/opendatahub-io/modelexpress
+    git.commit: abf97f7dd720589f4c467a3ecdec61d5d1b08d51
+  odh-ai-gateway-controller:
+    git.url: https://github.com/opendatahub-io/ai-gateway-controller
+    git.commit: c46a372efd2fdc625d6d1f73522e4c99841abb48
+  odh-eval-hub-inspectai:
+    git.url: https://github.com/opendatahub-io/eval-hub-contrib
+    git.commit: e0ab22a6801ab6e64f325c6e47a219719e2a05fa
+  odh-mod-arch-data-registry:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: d05f3f08076afed75b20ba70525da22a47f14370
+  odh-autorag-inference:
+    git.url: https://github.com/opendatahub-io/pipelines-components
+    git.commit: f83797f41abe3f579eb0d86c4e788262ff9883e6
+  odh-mod-arch-data-connect-hub:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 23e40702436c1db3b6a933d206ddf45d9ffe46ef
+  odh-llm-d-coordinator:
+    git.url: https://github.com/opendatahub-io/llm-d-router
+    git.commit: 449701231d9676fc5355c5638cd544b9cd3e33cd
+  odh-eval-hub-lighteval:
+    git.url: https://github.com/opendatahub-io/eval-hub-contrib
+    git.commit: e0ab22a6801ab6e64f325c6e47a219719e2a05fa
+  odh-praxis-ai-grid-operator:
+    git.url: https://github.com/opendatahub-io/praxis-ai-grid-operator
+    git.commit: f0c8364411466c86b598a03a1dee2626d149bba4
+  odh-openshell-sandbox:
+    git.url: https://github.com/opendatahub-io/openshell
+    git.commit: f4fc41facd47f7f4746a05c4f2809abfd279cad6
+  odh-praxis-grid-gateway:
+    git.url: https://github.com/opendatahub-io/praxis-ai-grid-operator
+    git.commit: f0c8364411466c86b598a03a1dee2626d149bba4
+  odh-praxis-grid-enrollment:
+    git.url: https://github.com/opendatahub-io/praxis-ai-grid-operator
+    git.commit: f0c8364411466c86b598a03a1dee2626d149bba4
+  odh-maas-discovery:
+    git.url: https://github.com/opendatahub-io/models-as-a-service
+    git.commit: 20bfa85b99799bb7be65c20a62109d0dbfee0eb2
+  odh-workbench-jupyter-baseline-cpu-py312-c9s:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 7de8c22e5be1525e9374c80851a32db91bac1ebe
+  odh-workbench-codeserver-baseline-cpu-py312-c9s:
+    git.url: ''
+    git.commit: ''
+  odh-openshell-sandbox-openclaw:
+    git.url: https://github.com/opendatahub-io/openshell
+    git.commit: f4fc41facd47f7f4746a05c4f2809abfd279cad6
+  odh-workbench-jupyter-universal-cpu-py312-c9s:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 6317d9d102c50661907a1d8dfb50e6ddd6fa0ba5
+  odh-openshell-e2e:
+    git.url: https://github.com/opendatahub-io/openshell
+    git.commit: f4fc41facd47f7f4746a05c4f2809abfd279cad6
+  odh-openshell-dashboard:
+    git.url: https://github.com/opendatahub-io/openshell-dashboard
+    git.commit: 66b24181aeea84e6e3f960dfb81e0d812383370f
+  odh-workbench-codeserver-minimal-cpu-py312:
+    git.url: ''
+    git.commit: ''
+  odh-kserve-kueue-controller:
+    git.url: https://github.com/opendatahub-io/kserve
+    git.commit: d195676cd4f8929f59b930e8da17cf21ea8bb616
+  odh-mcp-lifecycle-module-operator-e2e:
+    git.url: https://github.com/opendatahub-io/mcp-lifecycle-module-operator
+    git.commit: 347d21345221b93211e6edd05a864f4d5dcfbeec
+  odh-observability-e2e:
+    git.url: https://github.com/opendatahub-io/odh-observability
+    git.commit: db861fc8b96a023ff8d41256b12dc6e19f94c2fd
+  odh-llm-d-kv-pvc-evictor:
+    git.url: https://github.com/opendatahub-io/kv-cache-evictor
+    git.commit: bb699a5cc3a53f83b9d9e3a559cce76ffef0164e
+  odh-mod-arch-ai-safety:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: ba7d3c5b086b45423af4892731d5e3ecacbd0358
+  odh-rhaii-dashboard:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 3b09dd6226f2686cc3a69277cc5f2664dd78eb64
+  odh-eval-hub-lm-eval:
+    git.url: https://github.com/opendatahub-io/eval-hub-contrib
+    git.commit: e0ab22a6801ab6e64f325c6e47a219719e2a05fa
+  odh-eval-hub-promptfoo:
+    git.url: https://github.com/opendatahub-io/eval-hub-contrib
+    git.commit: e0ab22a6801ab6e64f325c6e47a219719e2a05fa
+  odh-collector:
+    git.url: https://github.com/opendatahub-io/kuberay
+    git.commit: bd6361a84de453a5347f6fc88c0e85a9333da764
+  odh-history-server:
+    git.url: https://github.com/opendatahub-io/kuberay
+    git.commit: bd6361a84de453a5347f6fc88c0e85a9333da764
+  odh-synthetic-e2e:
+    git.url: https://github.com/opendatahub-io/synthetic-e2e
+    git.commit: b38717bac2ac5e28f8354c13cf01b1c903ad303d
+  odh-workbench-jupyter-universal-cuda-py312:
+    git.url: https://github.com/opendatahub-io/notebooks
+    git.commit: 6317d9d102c50661907a1d8dfb50e6ddd6fa0ba5
+  odh-ai-metering-service:
+    git.url: https://github.com/opendatahub-io/ai-metering-service
+    git.commit: 836f058327a1e3f30ece31364dc63717817b6ef9
+  odh-dashboard-operator-e2e:
+    git.url: https://github.com/opendatahub-io/odh-dashboard
+    git.commit: 07ae89ae212c081b66b545e21a63dbdee0f80766
+  odh-ray-image-tests:
+    git.url: https://github.com/opendatahub-io/distributed-workloads
+    git.commit: 013eb3ba45d0c253018bba5af38def3b74a2e1a1
