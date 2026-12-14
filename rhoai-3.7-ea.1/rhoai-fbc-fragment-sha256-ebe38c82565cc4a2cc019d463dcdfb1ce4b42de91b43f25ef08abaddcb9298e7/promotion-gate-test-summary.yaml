@@ -7,8 +7,20 @@ odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:ebe38c82565cc4a2cc019d463dc
 updateChannel: beta
 clusterName: nb371-2611
 openshiftVersion: 4.20-latest
+podLogArchive: ods-install/rhods-logs-2026-12-14-0815.log.gz
+podLogArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/76/rhods-logs-2026-12-14-0815.log.gz
+bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/76/promotion-gate-bvt-76.tar.gz
+podLogArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/76/rhods-logs-2026-12-14-0815.log.gz
+bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/76/promotion-gate-bvt-76.tar.gz
 failureReason: 'RHOAI Health Check failed: **** PIPELINE STOPPED: RHOAI Operator Health
   Check failed! ****'
+jiraIssues:
+- key: RHAI-151862
+  url: https://redhat.atlassian.net/browse/RHAI-151862
+  action: created
+- key: RHAI-151863
+  url: https://redhat.atlassian.net/browse/RHAI-151863
+  action: created
 ocpConsoleUrl: https://console-openshift-console.apps.rosa.nb371-2611.cuyp.s3.devshift.org
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/nightly-bvt/rhoai-3.7-ea.1/rhoai-fbc-fragment-sha256-ebe38c82565cc4a2cc019d463dcdfb1ce4b42de91b43f25ef08abaddcb9298e7/promotion-gate-test-summary.yaml
 operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:ebe38c82565cc4a2cc019d463dcdfb1ce4b42de91b43f25ef08abaddcb9298e7
@@ -16,8 +28,17 @@ blockingComponentsMetaData:
   operatorBundleImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:ebe38c82565cc4a2cc019d463dcdfb1ce4b42de91b43f25ef08abaddcb9298e7
   failedComponents:
   - componentName: Notebooks Server
-    Jira: ''
-    JiraUrl: ''
+    Jira: RHAI-151862
+    JiraUrl: https://redhat.atlassian.net/browse/RHAI-151862
+  - componentName: TestOps
+    Jira: RHAI-151863
+    JiraUrl: https://redhat.atlassian.net/browse/RHAI-151863
+orgPulseLinks:
+- label: Pod logs
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/76/rhods-logs-2026-12-14-0815.log.gz
+- label: BVT results
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/76/promotion-gate-bvt-76.tar.gz
+s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Frhoai-nightly-bvt%2F76%2F
 cluster-health:
   status: passed
   passed: 1
