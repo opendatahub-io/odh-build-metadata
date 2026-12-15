@@ -7,9 +7,20 @@ odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:9b61b03363f1996a8b0bd4b6fc9
 updateChannel: stable-3.5
 clusterName: nb35-2614
 openshiftVersion: 4.20-latest
+podLogArchive: ods-install/rhods-logs-2026-12-15-0014.log.gz
+podLogArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/78/rhods-logs-2026-12-15-0014.log.gz
+bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/78/promotion-gate-bvt-78.tar.gz
+podLogArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/78/rhods-logs-2026-12-15-0014.log.gz
+bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/78/promotion-gate-bvt-78.tar.gz
 ocpConsoleUrl: https://console-openshift-console.apps.rosa.nb35-2614.eba4.s3.devshift.org
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/nightly-bvt/rhoai-3.5/rhoai-fbc-fragment-sha256-9b61b03363f1996a8b0bd4b6fc9b1b33cfb90b7dd509fc8b0e08757241806170/promotion-gate-test-summary.yaml
 operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:9b61b03363f1996a8b0bd4b6fc9b1b33cfb90b7dd509fc8b0e08757241806170
+orgPulseLinks:
+- label: Pod logs
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/78/rhods-logs-2026-12-15-0014.log.gz
+- label: BVT results
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/rhoai-nightly-bvt/78/promotion-gate-bvt-78.tar.gz
+s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Frhoai-nightly-bvt%2F78%2F
 cluster-health:
   status: passed
   passed: 1
