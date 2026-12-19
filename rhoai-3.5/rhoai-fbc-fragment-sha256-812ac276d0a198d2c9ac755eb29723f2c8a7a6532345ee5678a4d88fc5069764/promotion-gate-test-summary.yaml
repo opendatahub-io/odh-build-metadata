@@ -1,0 +1,137 @@
+build: '87'
+qualityGate: ''
+status: passed
+jenkinsUrl: /job/devops/job/rhoai-nightly-bvt/87/
+rhoaiVersion: 3.5.8
+odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:812ac276d0a198d2c9ac755eb29723f2c8a7a6532345ee5678a4d88fc5069764
+updateChannel: stable-3.5
+clusterName: nb35-2627
+openshiftVersion: 4.20-latest
+ocpConsoleUrl: https://console-openshift-console.apps.rosa.nb35-2627.vao6.s3.devshift.org
+githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/nightly-bvt/rhoai-3.5/rhoai-fbc-fragment-sha256-812ac276d0a198d2c9ac755eb29723f2c8a7a6532345ee5678a4d88fc5069764/promotion-gate-test-summary.yaml
+operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:812ac276d0a198d2c9ac755eb29723f2c8a7a6532345ee5678a4d88fc5069764
+cluster-health:
+  status: passed
+  passed: 1
+  failed: 0
+  skipped: 0
+operator-health:
+  status: passed
+  passed: 4
+  failed: 0
+  skipped: 0
+components:
+  dashboard:
+    status: Ready
+    dscComponent: dashboard
+    passed: 0
+    failed: 0
+    skipped: 0
+  aipipelines:
+    status: Ready
+    dscComponent: aipipelines
+    passed: 0
+    failed: 0
+    skipped: 0
+  ray:
+    status: Ready
+    dscComponent: ray
+    passed: 0
+    failed: 0
+    skipped: 0
+  workbenches:
+    status: Ready
+    dscComponent: workbenches
+    passed: 0
+    failed: 0
+    skipped: 0
+  kserve:
+    status: Ready
+    dscComponent: kserve
+    passed: 0
+    failed: 0
+    skipped: 0
+  ai-evaluations:
+    status: Ready
+    dscComponent: trustyai
+    passed: 0
+    failed: 0
+    skipped: 0
+  ai-guardrails:
+    status: Ready
+    dscComponent: trustyai
+    passed: 0
+    failed: 0
+    skipped: 0
+  ai-safety:
+    status: Ready
+    dscComponent: trustyai
+    passed: 0
+    failed: 0
+    skipped: 0
+  ai-safety-orchestration:
+    status: Ready
+    dscComponent: trustyai
+    passed: 0
+    failed: 0
+    skipped: 0
+  trainingoperator:
+    status: NotInstalled
+    dscComponent: trainingoperator
+    passed: 0
+    failed: 0
+    skipped: 0
+  trainer:
+    status: Ready
+    dscComponent: trainer
+    passed: 0
+    failed: 0
+    skipped: 0
+  modelregistry:
+    status: Ready
+    dscComponent: modelregistry
+    passed: 0
+    failed: 0
+    skipped: 0
+  feastoperator:
+    status: Ready
+    dscComponent: feastoperator
+    passed: 0
+    failed: 0
+    skipped: 0
+  llamastackoperator:
+    status: Unknown
+    dscComponent: llamastackoperator
+    passed: 0
+    failed: 0
+    skipped: 0
+  ogx:
+    status: Ready
+    dscComponent: ogx
+    passed: 0
+    failed: 0
+    skipped: 0
+  mlflowoperator:
+    status: Ready
+    dscComponent: mlflowoperator
+    passed: 0
+    failed: 0
+    skipped: 0
+  modelsasservice:
+    status: Ready
+    dscComponent: kserve.modelsAsService
+    passed: 0
+    failed: 0
+    skipped: 0
+  sparkoperator:
+    status: NotInstalled
+    dscComponent: sparkoperator
+    passed: 0
+    failed: 0
+    skipped: 0
+  aigateway:
+    status: Ready
+    dscComponent: aigateway
+    passed: 0
+    failed: 0
+    skipped: 0
