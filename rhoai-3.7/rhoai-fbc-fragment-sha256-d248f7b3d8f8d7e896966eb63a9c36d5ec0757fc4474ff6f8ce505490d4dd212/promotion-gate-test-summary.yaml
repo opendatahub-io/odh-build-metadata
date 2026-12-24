@@ -8,9 +8,20 @@ updateChannel: stable-3.x
 leaderPr: https://github.com/red-hat-data-services/gated-artifacts-promoter/pull/228
 clusterName: pg-b155
 openshiftVersion: 4.20-latest
+podLogArchive: ods-install/rhods-logs-2026-12-24-0402.log.gz
+podLogArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/155/rhods-logs-2026-12-24-0402.log.gz
+bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/155/promotion-gate-bvt-155.tar.gz
+podLogArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/155/rhods-logs-2026-12-24-0402.log.gz
+bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/155/promotion-gate-bvt-155.tar.gz
 ocpConsoleUrl: https://console-openshift-console.apps.rosa.pg-b155.a9bm.s3.devshift.org
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/promotion-gate/rhoai-3.7/rhoai-fbc-fragment-sha256-d248f7b3d8f8d7e896966eb63a9c36d5ec0757fc4474ff6f8ce505490d4dd212/promotion-gate-test-summary.yaml
 operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:d248f7b3d8f8d7e896966eb63a9c36d5ec0757fc4474ff6f8ce505490d4dd212
+orgPulseLinks:
+- label: Pod logs
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/155/rhods-logs-2026-12-24-0402.log.gz
+- label: BVT results
+  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/155/promotion-gate-bvt-155.tar.gz
+s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Fpromotion-gate-tests%2F155%2F
 cluster-health:
   status: passed
   passed: 1
