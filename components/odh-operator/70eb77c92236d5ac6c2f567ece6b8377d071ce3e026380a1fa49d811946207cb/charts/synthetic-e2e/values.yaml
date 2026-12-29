@@ -1,0 +1,11 @@
+namespace: redhat-ods-applications
+image: quay.io/opendatahub/odh-synthetic-e2e:odh-stable
+relatedImages:
+  RELATED_IMAGE_SYNTHETIC_OPERAND: ""
+resources:
+  requests:
+    cpu: 10m
+    memory: 32Mi
+  limits:
+    cpu: 200m
+    memory: 128Mi
