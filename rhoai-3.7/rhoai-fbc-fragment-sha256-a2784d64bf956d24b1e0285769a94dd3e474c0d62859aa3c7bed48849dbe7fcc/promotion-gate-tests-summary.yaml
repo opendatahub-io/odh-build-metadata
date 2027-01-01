@@ -1,27 +1,16 @@
-build: '2'
+build: '3'
 qualityGate: promotion-gate
 status: passed
-jenkinsUrl: /job/devops/job/promotion-gate-tests/2/
+jenkinsUrl: /job/devops/job/promotion-gate-tests/3/
 rhoaiVersion: 3.7.0
 odsBuildUrl: quay.io/rhoai/rhoai-fbc-fragment@sha256:a2784d64bf956d24b1e0285769a94dd3e474c0d62859aa3c7bed48849dbe7fcc
-correlationId: ai-safety-promotion-gate-20270101
+correlationId: ai-safety-promotion-gate-20270101-r2
 updateChannel: stable-3.x
 clusterName: ai-safety-promo
 openshiftVersion: 4.20-latest
-podLogArchive: ods-install/rhods-logs-2027-01-01-0855.log.gz
-podLogArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/2/rhods-logs-2027-01-01-0855.log.gz
-bvtResultsArchiveUrl: https://opensearch-jenkins-dev-966199772278.s3.us-east-1.amazonaws.com/jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/2/promotion-gate-bvt-2.tar.gz
-podLogArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/2/rhods-logs-2027-01-01-0855.log.gz
-bvtResultsArchiveUrlConsole: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/2/promotion-gate-bvt-2.tar.gz
 ocpConsoleUrl: https://console-openshift-console.apps.rosa.ai-safety-promo.2il7.s3.devshift.org
 githubSummaryUrl: https://github.com/opendatahub-io/odh-build-metadata/blob/promotion-gate/rhoai-3.7/rhoai-fbc-fragment-sha256-a2784d64bf956d24b1e0285769a94dd3e474c0d62859aa3c7bed48849dbe7fcc/promotion-gate-tests-summary.yaml
 operatorImage: quay.io/rhoai/rhoai-fbc-fragment@sha256:a2784d64bf956d24b1e0285769a94dd3e474c0d62859aa3c7bed48849dbe7fcc
-orgPulseLinks:
-- label: Pod logs
-  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/2/rhods-logs-2027-01-01-0855.log.gz
-- label: BVT results
-  href: https://us-east-1.console.aws.amazon.com/s3/object/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports/ci-artifacts/devops/promotion-gate-tests/2/promotion-gate-bvt-2.tar.gz
-s3ArtifactsFolderConsoleUrl: https://us-east-1.console.aws.amazon.com/s3/buckets/opensearch-jenkins-dev-966199772278?region=us-east-1&prefix=jenkins-test-reports%2Fci-artifacts%2Fdevops%2Fpromotion-gate-tests%2F2%2F
 cluster-health:
   status: passed
   passed: 1
@@ -70,21 +59,21 @@ components:
     failed: 0
     skipped: 0
   ai-evaluations:
-    status: passed
+    status: Ready
     dscComponent: trustyai
-    passed: 4
+    passed: 0
     failed: 0
     skipped: 0
   ai-guardrails:
-    status: passed
+    status: Ready
     dscComponent: trustyai
-    passed: 1
+    passed: 0
     failed: 0
     skipped: 0
   ai-safety:
-    status: passed
+    status: Ready
     dscComponent: trustyai
-    passed: 3
+    passed: 0
     failed: 0
     skipped: 0
   ai-safety-orchestration:
